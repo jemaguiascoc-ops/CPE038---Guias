@@ -99,3 +99,22 @@ The existing office environment uses computers, Microsoft Excel, physical logboo
 | REQ-07 | As an Operations Manager, I want to search previous records so that I can retrieve trip and billing information easily. | Given records exist, when I search using available details, then the system displays matching records. Error: If no matching record is found, the system displays a message. |
 | REQ-08 | As an Office Staff member, I want to record and retrieve transmittal information so that related documents are organized. | Given transmittal details are available, when I save or search for a record, then the system stores or displays the information. Error: If required details are missing, the system displays an error message. |
 
+
+
+# 4. NONFUNCTIONAL REQUIREMENTS
+
+| ID | Category | Requirement |
+|---|---|---|
+| NFR-01 | Performance | The system shall display search results within 3 seconds. |
+| NFR-02 | Security | The system shall require users to log in before accessing records. |
+| NFR-03 | Usability | A user shall be able to record a trip within 5 minutes after basic instructions. |
+| NFR-04 | Accessibility | The system shall allow users to navigate its main functions using a keyboard. |
+
+## 4.1 Project Constraints
+
+| No. | Constraint | Type |
+|---|---|---|
+| 1 | The system must be developed using Python. | Technical |
+| 2 | The system must use available company resources to minimize additional expenses. | Economic |
+| 3 | Company and customer information must remain confidential. | Ethical |
+
