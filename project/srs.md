@@ -84,3 +84,18 @@ The existing office environment uses computers, Microsoft Excel, physical logboo
 - Users will enter accurate and complete information when recording trips and billing transactions.
 - The system's records will depend on the information entered by authorized users.
 - The company will provide access to the necessary operational information for recording and monitoring purposes.
+
+- 
+# 3. FUNCTIONAL REQUIREMENTS
+
+| ID | User Story | Acceptance Criteria |
+|---|---|---|
+| REQ-01 | As an Office Staff member, I want to record daily trips so that trip information is organized. | Given the user has trip details, when they save the information, then the system records the trip. Error: If required fields are empty, the system displays an error message. |
+| REQ-02 | As a Coordinator, I want to view trip records so that I can monitor daily trips. | Given trip records exist, when I open the trip list, then the system displays the records. Error: If no records exist, the system displays a message. |
+| REQ-03 | As an Office Staff member, I want to update trip records so that incorrect information can be corrected. | Given a trip record exists, when I edit and save it, then the system updates the record. Error: If the record cannot be found, the system displays an error message. |
+| REQ-04 | As an Office Staff member, I want to record billing information so that completed trips have billing records. | Given a completed trip exists, when I enter and save billing details, then the system stores the information. Error: If required details are missing, the system displays an error message. |
+| REQ-05 | As an Operations Manager, I want to monitor billed and unbilled trips so that I can track billing progress. | Given trip records exist, when I view their billing status, then the system identifies billed and unbilled trips. Error: If no records exist, the system displays a message. |
+| REQ-06 | As an Office Staff member, I want to view unbilled trips so that I can identify trips that still need billing. | Given unbilled trips exist, when I open the unbilled list, then the system displays them. Error: If no unbilled trips exist, the system displays a message. |
+| REQ-07 | As an Operations Manager, I want to search previous records so that I can retrieve trip and billing information easily. | Given records exist, when I search using available details, then the system displays matching records. Error: If no matching record is found, the system displays a message. |
+| REQ-08 | As an Office Staff member, I want to record and retrieve transmittal information so that related documents are organized. | Given transmittal details are available, when I save or search for a record, then the system stores or displays the information. Error: If required details are missing, the system displays an error message. |
+
