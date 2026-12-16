@@ -112,6 +112,24 @@ The existing office environment uses computers, Microsoft Excel, physical logboo
 
 ## 4.1 Project Constraints
 
+
+# 5. REQUIREMENTS TRACEABILITY MATRIX
+
+| Requirement ID | Requirement Description |
+|---|---|
+| REQ-01 | Record daily trips. |
+| REQ-02 | View trip records. |
+| REQ-03 | Update trip records. |
+| REQ-04 | Record billing information. |
+| REQ-05 | Monitor billed and unbilled trips. |
+| REQ-06 | View unbilled trips. |
+| REQ-07 | Search previous records. |
+| REQ-08 | Record and retrieve transmittal information. |
+| NFR-01 | Display search results within 3 seconds. |
+| NFR-02 | Require user login. |
+| NFR-03 | Allow trip recording within 5 minutes. |
+| NFR-04 | Support keyboard navigation. |
+
 | No. | Constraint | Type |
 |---|---|---|
 | 1 | The system must be developed using Python. | Technical |
