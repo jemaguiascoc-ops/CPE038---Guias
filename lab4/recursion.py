@@ -24,3 +24,17 @@ def count_items(menu):
 menu = ['Home', ['Products', ['Laptops', 'Phones'], 'Services'], 'About', ['Help', ['FAQ']]]
 
 print("Total menu items:", count_items(menu))
+
+
+def depth(menu):
+    max_depth = 1
+
+    for item in menu:
+        if isinstance(item, list):
+            max_depth = max(max_depth, 1 + depth(item))
+
+    return max_depth
+
+
+print("Menu depth:", depth(menu))
+
