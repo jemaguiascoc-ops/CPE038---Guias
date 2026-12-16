@@ -8,32 +8,25 @@ records = [
 ]
 
 
-class Student:
-    def __init__(self, student_id, score1, score2, score3):
-        self.student_id = student_id
-        self.score1 = score1
-        self.score2 = score2
-        self.score3 = score3
-
-    def average(self):
-        return (self.score1 + self.score2 + self.score3) / 3
-
-    def status(self):
-        return "PASSED" if self.average() >= 75 else "FAILED"
+def average(record):
+    student_id, score1, score2, score3 = record
+    return (score1 + score2 + score3) / 3
 
 
-students = []
+def summary(records):
+    total = 0
 
-for record in records:
-    student = Student(*record)
-    students.append(student)
+    for record in records:
+        student_id = record[0]
+        avg = average(record)
 
-total = 0
+        status = "PASSED" if avg >= 75 else "FAILED"
 
-for student in students:
-    avg = student.average()
-    print(f"{student.student_id} | {avg:.2f} | {student.status()}")
-    total += avg
+        print(f"{student_id} | {avg:.2f} | {status}")
+        total += avg
 
-class_average = total / len(students)
-print(f"Class Average: {class_average:.2f}")
+    class_average = total / len(records)
+    print(f"Class Average: {class_average:.2f}")
+
+
+summary(records)
