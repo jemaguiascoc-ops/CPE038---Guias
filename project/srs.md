@@ -130,6 +130,24 @@ The existing office environment uses computers, Microsoft Excel, physical logboo
 | NFR-03 | Allow trip recording within 5 minutes. |
 | NFR-04 | Support keyboard navigation. |
 
+
+# 6. PEER REVIEW CHECKLIST
+
+| Checklist Question | Yes | No |
+|---|:---:|:---:|
+| Every story has a role, a goal, and a benefit. | ✓ | |
+| Every story is small enough for one week. | ✓ | |
+| Every criterion can be tested. | ✓ | |
+| Every story has an error case. | ✓ | |
+| Every quality requirement has a number. | ✓ | |
+| Every requirement has a unique ID. | ✓ | |
+| Assumptions not from the beneficiary are marked. | | ✓ |
+
+## Partner's Comments
+
+1. The requirements are clear and organized according to the system's functions.
+2. The system's scope is appropriate and focuses on trip recording and billing.
+
 | No. | Constraint | Type |
 |---|---|---|
 | 1 | The system must be developed using Python. | Technical |
