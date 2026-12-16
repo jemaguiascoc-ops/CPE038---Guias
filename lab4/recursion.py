@@ -7,3 +7,20 @@ def factorial(n):
 
 
 print("Factorial of 4:", factorial(4))
+
+
+def count_items(menu):
+    count = 0
+
+    for item in menu:
+        if isinstance(item, list):
+            count += count_items(item)
+        else:
+            count += 1
+
+    return count
+
+
+menu = ['Home', ['Products', ['Laptops', 'Phones'], 'Services'], 'About', ['Help', ['FAQ']]]
+
+print("Total menu items:", count_items(menu))
